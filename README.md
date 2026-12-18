@@ -1,0 +1,35 @@
+# Nintendo Museum Ticket Guide
+
+Planning a visit to Uji, Kyoto? Learn how to buy Nintendo Museum tickets, verify your phone number and get your QR code. Each guide includes 28 screenshots of the booking process.
+
+You can enter the lottery three months before the month of your visit. If you missed it, look for **On Sale** on the official calendar. Remaining tickets are sold on a first-come, first-served basis.
+
+> **Is your date sold out?** [Check availability and set a ticket alert on Visit Alerts](https://alerts.farview.top/nintendo-museum?utm_source=github&utm_medium=referral&utm_campaign=nintendo_museum_guide&utm_content=readme_top). Choose one day or a range. If tickets come back, follow the notification to [Nintendo’s official calendar](https://museum-tickets.nintendo.com/en/calendar) to book.
+
+## Choose a language
+
+Read the full guide here on GitHub or open the web version on Visit Alerts for zoomable screenshots and video walkthroughs.
+
+| Language | Visit Alerts · Web guide | Calendar & alerts | GitHub |
+| --- | --- | --- | --- |
+| English | [Nintendo Museum ticket guide](https://alerts.farview.top/en/ticket-guide?utm_source=github&utm_medium=referral&utm_campaign=nintendo_museum_guide&utm_content=readme_guide_en) | [Check dates and alerts](https://alerts.farview.top/en/nintendo-museum?utm_source=github&utm_medium=referral&utm_campaign=nintendo_museum_guide&utm_content=readme_dates_en) | [Read](guides/en.md) |
+| 简体中文 | [任天堂博物馆购票指南](https://alerts.farview.top/zh-cn/ticket-guide?utm_source=github&utm_medium=referral&utm_campaign=nintendo_museum_guide&utm_content=readme_guide_zh-cn) | [查看日期和余票提醒](https://alerts.farview.top/zh-cn/nintendo-museum?utm_source=github&utm_medium=referral&utm_campaign=nintendo_museum_guide&utm_content=readme_dates_zh-cn) | [阅读](guides/zh-cn.md) |
+| 繁體中文 | [任天堂博物館購票指南](https://alerts.farview.top/zh-tw/ticket-guide?utm_source=github&utm_medium=referral&utm_campaign=nintendo_museum_guide&utm_content=readme_guide_zh-tw) | [查看日期和餘票提醒](https://alerts.farview.top/zh-tw/nintendo-museum?utm_source=github&utm_medium=referral&utm_campaign=nintendo_museum_guide&utm_content=readme_dates_zh-tw) | [閱讀](guides/zh-tw.md) |
+| 日本語 | [ニンテンドーミュージアムのチケット購入ガイド](https://alerts.farview.top/ja/ticket-guide?utm_source=github&utm_medium=referral&utm_campaign=nintendo_museum_guide&utm_content=readme_guide_ja) | [日程と空き通知を確認する](https://alerts.farview.top/ja/nintendo-museum?utm_source=github&utm_medium=referral&utm_campaign=nintendo_museum_guide&utm_content=readme_dates_ja) | [読む](guides/ja.md) |
+| Español | [Guía de entradas para el Nintendo Museum](https://alerts.farview.top/es/ticket-guide?utm_source=github&utm_medium=referral&utm_campaign=nintendo_museum_guide&utm_content=readme_guide_es) | [Consultar fechas y alertas](https://alerts.farview.top/es/nintendo-museum?utm_source=github&utm_medium=referral&utm_campaign=nintendo_museum_guide&utm_content=readme_dates_es) | [Leer](guides/es.md) |
+| Deutsch | [Ticketguide für das Nintendo Museum](https://alerts.farview.top/de/ticket-guide?utm_source=github&utm_medium=referral&utm_campaign=nintendo_museum_guide&utm_content=readme_guide_de) | [Termine und Ticketalarme ansehen](https://alerts.farview.top/de/nintendo-museum?utm_source=github&utm_medium=referral&utm_campaign=nintendo_museum_guide&utm_content=readme_dates_de) | [Lesen](guides/de.md) |
+| Português | [Guia de ingressos do Nintendo Museum](https://alerts.farview.top/pt-br/ticket-guide?utm_source=github&utm_medium=referral&utm_campaign=nintendo_museum_guide&utm_content=readme_guide_pt-br) | [Ver datas e alertas](https://alerts.farview.top/pt-br/nintendo-museum?utm_source=github&utm_medium=referral&utm_campaign=nintendo_museum_guide&utm_content=readme_dates_pt-br) | [Ler](guides/pt-br.md) |
+
+## Video walkthroughs
+
+YouTube · [English](https://www.youtube.com/watch?v=EH6gJFWIz1o) · [简体中文](https://www.youtube.com/watch?v=wkl_zwYXR5M) · [日本語](https://www.youtube.com/watch?v=sOvLeoV6tBo)
+
+![Nintendo Museum entrance in Uji, Kyoto](assets/entrance.webp)
+
+[Nintendo Museum Entrance](https://commons.wikimedia.org/wiki/File:Nintendo_Museum_Entrance.jpg) · Nagomijirap / Wikimedia Commons · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · Resized and converted to WebP.
+
+---
+
+**Visit Alerts** is an independent guide and availability tracker. It cannot reserve tickets or check personal lottery results. Only enter your Nintendo Account and payment information on Nintendo’s own site.
+
+Booking screenshots are from the [Nintendo Museum ticketing site](https://museum-tickets.nintendo.com/) and [museum website](https://museum.nintendo.com/en/index.html). Dates and availability are examples. The photo license above applies to the entrance photo only.

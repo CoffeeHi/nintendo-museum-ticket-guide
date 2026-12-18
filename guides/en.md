@@ -1,8 +1,8 @@
 # Nintendo Museum ticket guide
 
-[← GitHub](../README.md) · **English** · [简体中文](zh-cn.md) · [繁體中文](zh-tw.md) · [日本語](ja.md) · [Español](es.md) · [Deutsch](de.md) · [Português](pt-br.md)
+[← GitHub](../README.md) · **English** · [简体中文](zh-cn.md) · [繁體中文](zh-tw.md) · [日本語](ja.md) · [Español](es.md) · [Deutsch](de.md) · [Português](pt-br.md) · [한국어](ko.md) · [ไทย](th.md) · [Français](fr.md) · [Italiano](it.md) · [हिन्दी](hi.md)
 
-**[Read on Visit Alerts](https://alerts.farview.top/en/ticket-guide?utm_source=github&utm_medium=referral&utm_campaign=nintendo_museum_guide&utm_content=guide_top_en)** · Checked 14 December 2026
+**[Read on Visit Alerts](https://alerts.farview.top/en/ticket-guide?utm_source=github&utm_medium=referral&utm_campaign=nintendo_museum_guide&utm_content=guide_top_en)** · Updated 18 December 2026
 
 From the ticket drawing to the museum gate in Uji. Follow the English booking screens, or jump straight to the step you’re on.
 
@@ -173,13 +173,13 @@ The form depends on your Nintendo Account region. A Japan account shows Japanese
 
 <a href="../assets/names.webp"><img src="../assets/names.webp" width="680" alt="Purchaser details · Name / Phone Number"></a>
 
-For non-Japanese visitors, copy each name from the visitor’s passport. Leave out account nicknames. Last name is the family name and First name is the given name. For a Chinese passport, copy the printed pinyin. You can’t edit names after purchase.
+For non-Japanese visitors, copy each name from the visitor’s passport. Leave out account nicknames. Last name is the family name and First name is the given name. You can’t edit names after purchase.
 
-**Example · 王小明**
+**Example · Emily Parker**
 
 | Last name | First name |
 | --- | --- |
-| WANG | XIAOMING |
+| PARKER | EMILY |
 
 [↑ Back to contents](#contents)
 

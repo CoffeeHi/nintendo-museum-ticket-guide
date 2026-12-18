@@ -1,8 +1,8 @@
 # ニンテンドーミュージアムのチケット購入ガイド
 
-[← GitHub](../README.md) · [English](en.md) · [简体中文](zh-cn.md) · [繁體中文](zh-tw.md) · **日本語** · [Español](es.md) · [Deutsch](de.md) · [Português](pt-br.md)
+[← GitHub](../README.md) · [English](en.md) · [简体中文](zh-cn.md) · [繁體中文](zh-tw.md) · **日本語** · [Español](es.md) · [Deutsch](de.md) · [Português](pt-br.md) · [한국어](ko.md) · [ไทย](th.md) · [Français](fr.md) · [Italiano](it.md) · [हिन्दी](hi.md)
 
-**[Visit Alerts でウェブ版を読む](https://alerts.farview.top/ja/ticket-guide?utm_source=github&utm_medium=referral&utm_campaign=nintendo_museum_guide&utm_content=guide_top_ja)** · 2026年12月14日確認
+**[Visit Alerts でウェブ版を読む](https://alerts.farview.top/ja/ticket-guide?utm_source=github&utm_medium=referral&utm_campaign=nintendo_museum_guide&utm_content=guide_top_ja)** · 2026年12月18日更新
 
 抽選の申し込みから京都・宇治のミュージアムに入館するまで、英語版の購入画面に沿ってご案内します。目次から必要な手順に進めます。
 
@@ -173,13 +173,13 @@ Visit Alertsで来館日や期間を指定すると、先着販売の空きが�
 
 <a href="../assets/names.webp"><img src="../assets/names.webp" width="680" alt="購入者情報 · Name / Phone Number"></a>
 
-ニックネームは使わず、来館者ご本人の氏名を入力します。外国籍の方はパスポートの表記に合わせ、「Last name」に姓、「First name」に名を入力してください。中国のパスポートの場合は、記載のピンインをそのまま使います。購入後は氏名を変更できません。
+ニックネームは使わず、来館者ご本人の氏名を入力します。外国籍の方はパスポートの表記に合わせ、「Last name」に姓、「First name」に名を入力してください。購入後は氏名を変更できません。
 
-**例 · 王小明**
+**例 · 山田 太郎**
 
 | 姓（Last name） | 名（First name） |
 | --- | --- |
-| WANG | XIAOMING |
+| YAMADA | TARO |
 
 [↑ 目次に戻る](#contents)
 

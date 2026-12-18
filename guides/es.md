@@ -1,8 +1,8 @@
 # Guía de entradas para el Nintendo Museum
 
-[← GitHub](../README.md) · [English](en.md) · [简体中文](zh-cn.md) · [繁體中文](zh-tw.md) · [日本語](ja.md) · **Español** · [Deutsch](de.md) · [Português](pt-br.md)
+[← GitHub](../README.md) · [English](en.md) · [简体中文](zh-cn.md) · [繁體中文](zh-tw.md) · [日本語](ja.md) · **Español** · [Deutsch](de.md) · [Português](pt-br.md) · [한국어](ko.md) · [ไทย](th.md) · [Français](fr.md) · [Italiano](it.md) · [हिन्दी](hi.md)
 
-**[Leer en Visit Alerts](https://alerts.farview.top/es/ticket-guide?utm_source=github&utm_medium=referral&utm_campaign=nintendo_museum_guide&utm_content=guide_top_es)** · Revisado el 14 de diciembre de 2026
+**[Leer en Visit Alerts](https://alerts.farview.top/es/ticket-guide?utm_source=github&utm_medium=referral&utm_campaign=nintendo_museum_guide&utm_content=guide_top_es)** · Actualizado el 18 de diciembre de 2026
 
 Desde el sorteo hasta la entrada al museo en Uji. Sigue las capturas del sitio de Nintendo en inglés o ve directamente al paso que necesites.
 
@@ -173,13 +173,13 @@ El formulario depende de la región de tu cuenta Nintendo. Las cuentas de Japón
 
 <a href="../assets/names.webp"><img src="../assets/names.webp" width="680" alt="Datos del comprador · Name / Phone Number"></a>
 
-Para los visitantes sin nacionalidad japonesa, copia el nombre que figura en el pasaporte de cada uno. No uses el apodo de la cuenta. En Last name escribe los apellidos y en First name, el nombre. Si el pasaporte es chino, copia el pinyin impreso. No podrás modificar los nombres después de la compra.
+Para los visitantes sin nacionalidad japonesa, copia el nombre que figura en el pasaporte de cada uno. No uses el apodo de la cuenta. En Last name escribe los apellidos y en First name, el nombre. No podrás modificar los nombres después de la compra.
 
-**Ejemplo · 王小明**
+**Ejemplo · Elena Torres Ruiz**
 
 | Apellidos | Nombre |
 | --- | --- |
-| WANG | XIAOMING |
+| TORRES RUIZ | ELENA |
 
 [↑ Volver al índice](#contents)
 

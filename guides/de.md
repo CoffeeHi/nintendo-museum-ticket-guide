@@ -1,8 +1,8 @@
 # Ticketguide für das Nintendo Museum
 
-[← GitHub](../README.md) · [English](en.md) · [简体中文](zh-cn.md) · [繁體中文](zh-tw.md) · [日本語](ja.md) · [Español](es.md) · **Deutsch** · [Português](pt-br.md)
+[← GitHub](../README.md) · [English](en.md) · [简体中文](zh-cn.md) · [繁體中文](zh-tw.md) · [日本語](ja.md) · [Español](es.md) · **Deutsch** · [Português](pt-br.md) · [한국어](ko.md) · [ไทย](th.md) · [Français](fr.md) · [Italiano](it.md) · [हिन्दी](hi.md)
 
-**[Webversion bei Visit Alerts](https://alerts.farview.top/de/ticket-guide?utm_source=github&utm_medium=referral&utm_campaign=nintendo_museum_guide&utm_content=guide_top_de)** · Geprüft am 14. Dezember 2026
+**[Webversion bei Visit Alerts](https://alerts.farview.top/de/ticket-guide?utm_source=github&utm_medium=referral&utm_campaign=nintendo_museum_guide&utm_content=guide_top_de)** · Aktualisiert am 18. Dezember 2026
 
 Von der Verlosung bis zum Einlass in Uji. Folge der Anleitung mit Bildern der englischen Ticketseite oder spring direkt zu dem Schritt, bei dem du gerade bist.
 
@@ -173,13 +173,13 @@ Welche Felder erscheinen, hängt von der Region deines Nintendo-Accounts ab. Bei
 
 <a href="../assets/names.webp"><img src="../assets/names.webp" width="680" alt="Käuferdaten · Name / Phone Number"></a>
 
-Trage bei Gästen ohne japanische Staatsangehörigkeit den Namen genau wie im jeweiligen Reisepass ein. Verwende keinen Spitznamen aus dem Account. „Last name“ steht für den Nachnamen und „First name“ für die Vornamen. Bei einem chinesischen Reisepass übernimm die Pinyin-Schreibweise. Nach dem Kauf sind keine Namensänderungen mehr möglich.
+Trage bei Gästen ohne japanische Staatsangehörigkeit den Namen genau wie im jeweiligen Reisepass ein. Verwende keinen Spitznamen aus dem Account. „Last name“ steht für den Nachnamen und „First name“ für die Vornamen. Nach dem Kauf sind keine Namensänderungen mehr möglich.
 
-**Beispiel · 王小明**
+**Beispiel · Anna Weber**
 
 | Nachname (Last name) | Vorname (First name) |
 | --- | --- |
-| WANG | XIAOMING |
+| WEBER | ANNA |
 
 [↑ Zurück zum Inhalt](#contents)
 

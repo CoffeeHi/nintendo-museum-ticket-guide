@@ -1,8 +1,8 @@
 # 任天堂博物馆购票指南
 
-[← GitHub](../README.md) · [English](en.md) · **简体中文** · [繁體中文](zh-tw.md) · [日本語](ja.md) · [Español](es.md) · [Deutsch](de.md) · [Português](pt-br.md)
+[← GitHub](../README.md) · [English](en.md) · **简体中文** · [繁體中文](zh-tw.md) · [日本語](ja.md) · [Español](es.md) · [Deutsch](de.md) · [Português](pt-br.md) · [한국어](ko.md) · [ไทย](th.md) · [Français](fr.md) · [Italiano](it.md) · [हिन्दी](hi.md)
 
-**[在 Visit Alerts 阅读网页版](https://alerts.farview.top/zh-cn/ticket-guide?utm_source=github&utm_medium=referral&utm_campaign=nintendo_museum_guide&utm_content=guide_top_zh-cn)** · 2026 年 12 月 14 日核对
+**[在 Visit Alerts 阅读网页版](https://alerts.farview.top/zh-cn/ticket-guide?utm_source=github&utm_medium=referral&utm_campaign=nintendo_museum_guide&utm_content=guide_top_zh-cn)** · 2026 年 12 月 18 日更新
 
 从抽签报名到扫码入馆，对照官网英文截图一步步买票。已经开始购票？从目录跳到你正在操作的步骤。
 

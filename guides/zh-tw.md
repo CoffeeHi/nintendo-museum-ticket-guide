@@ -1,8 +1,8 @@
 # 任天堂博物館購票指南
 
-[← GitHub](../README.md) · [English](en.md) · [简体中文](zh-cn.md) · **繁體中文** · [日本語](ja.md) · [Español](es.md) · [Deutsch](de.md) · [Português](pt-br.md)
+[← GitHub](../README.md) · [English](en.md) · [简体中文](zh-cn.md) · **繁體中文** · [日本語](ja.md) · [Español](es.md) · [Deutsch](de.md) · [Português](pt-br.md) · [한국어](ko.md) · [ไทย](th.md) · [Français](fr.md) · [Italiano](it.md) · [हिन्दी](hi.md)
 
-**[在 Visit Alerts 閱讀網頁版](https://alerts.farview.top/zh-tw/ticket-guide?utm_source=github&utm_medium=referral&utm_campaign=nintendo_museum_guide&utm_content=guide_top_zh-tw)** · 核對日期為 2026 年 12 月 14 日
+**[在 Visit Alerts 閱讀網頁版](https://alerts.farview.top/zh-tw/ticket-guide?utm_source=github&utm_medium=referral&utm_campaign=nintendo_museum_guide&utm_content=guide_top_zh-tw)** · 更新日期為 2026 年 12 月 18 日
 
 準備去京都宇治的任天堂博物館嗎？從報名抽籤到掃描 QR Code 入館，都可以對照英文畫面一步步操作。若已開始購票，可以從目錄直接跳到目前的步驟。
 

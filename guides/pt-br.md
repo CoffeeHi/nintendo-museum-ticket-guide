@@ -1,8 +1,8 @@
 # Guia de ingressos do Nintendo Museum
 
-[← GitHub](../README.md) · [English](en.md) · [简体中文](zh-cn.md) · [繁體中文](zh-tw.md) · [日本語](ja.md) · [Español](es.md) · [Deutsch](de.md) · **Português**
+[← GitHub](../README.md) · [English](en.md) · [简体中文](zh-cn.md) · [繁體中文](zh-tw.md) · [日本語](ja.md) · [Español](es.md) · [Deutsch](de.md) · **Português** · [한국어](ko.md) · [ไทย](th.md) · [Français](fr.md) · [Italiano](it.md) · [हिन्दी](hi.md)
 
-**[Ler no Visit Alerts](https://alerts.farview.top/pt-br/ticket-guide?utm_source=github&utm_medium=referral&utm_campaign=nintendo_museum_guide&utm_content=guide_top_pt-br)** · Revisado em 14 de dezembro de 2026
+**[Ler no Visit Alerts](https://alerts.farview.top/pt-br/ticket-guide?utm_source=github&utm_medium=referral&utm_campaign=nintendo_museum_guide&utm_content=guide_top_pt-br)** · Atualizado em 18 de dezembro de 2026
 
 Do sorteio à entrada do museu em Uji. Acompanhe as telas do site da Nintendo em inglês ou vá direto à etapa de que precisa.
 
@@ -173,13 +173,13 @@ O formulário varia conforme a região da Conta Nintendo. Nas contas do Japão, 
 
 <a href="../assets/names.webp"><img src="../assets/names.webp" width="680" alt="Dados do comprador · Name / Phone Number"></a>
 
-Para visitantes sem nacionalidade japonesa, copie o nome que consta no passaporte de cada um. Não use o apelido da conta. Em Last name, informe o sobrenome e, em First name, o nome. Para passaportes chineses, copie a grafia em pinyin impressa no documento. Os nomes não podem ser alterados após a compra.
+Para visitantes sem nacionalidade japonesa, copie o nome que consta no passaporte de cada um. Não use o apelido da conta. Em Last name, informe o sobrenome e, em First name, o nome. Os nomes não podem ser alterados após a compra.
 
-**Exemplo · 王小明**
+**Exemplo · Mariana Silva**
 
 | Sobrenome | Nome |
 | --- | --- |
-| WANG | XIAOMING |
+| SILVA | MARIANA |
 
 [↑ Voltar ao índice](#contents)
 

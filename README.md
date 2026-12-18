@@ -6,9 +6,9 @@ You can enter the lottery three months before the month of your visit. If you mi
 
 > **Is your date sold out?** [Check availability and set a ticket alert on Visit Alerts](https://alerts.farview.top/nintendo-museum?utm_source=github&utm_medium=referral&utm_campaign=nintendo_museum_guide&utm_content=readme_top). Choose one day or a range. If tickets come back, follow the notification to [Nintendo’s official calendar](https://museum-tickets.nintendo.com/en/calendar) to book.
 
-## Choose a language
+## Choose your language · 12 guides
 
-Read the full guide here on GitHub or open the web version on Visit Alerts for zoomable screenshots and video walkthroughs.
+Open the web guide on Visit Alerts for zoomable screenshots and video walkthroughs, or read the full guide on GitHub.
 
 | Language | Visit Alerts · Web guide | Calendar & alerts | GitHub |
 | --- | --- | --- | --- |
@@ -19,6 +19,11 @@ Read the full guide here on GitHub or open the web version on Visit Alerts for z
 | Español | [Guía de entradas para el Nintendo Museum](https://alerts.farview.top/es/ticket-guide?utm_source=github&utm_medium=referral&utm_campaign=nintendo_museum_guide&utm_content=readme_guide_es) | [Consultar fechas y alertas](https://alerts.farview.top/es/nintendo-museum?utm_source=github&utm_medium=referral&utm_campaign=nintendo_museum_guide&utm_content=readme_dates_es) | [Leer](guides/es.md) |
 | Deutsch | [Ticketguide für das Nintendo Museum](https://alerts.farview.top/de/ticket-guide?utm_source=github&utm_medium=referral&utm_campaign=nintendo_museum_guide&utm_content=readme_guide_de) | [Termine und Ticketalarme ansehen](https://alerts.farview.top/de/nintendo-museum?utm_source=github&utm_medium=referral&utm_campaign=nintendo_museum_guide&utm_content=readme_dates_de) | [Lesen](guides/de.md) |
 | Português | [Guia de ingressos do Nintendo Museum](https://alerts.farview.top/pt-br/ticket-guide?utm_source=github&utm_medium=referral&utm_campaign=nintendo_museum_guide&utm_content=readme_guide_pt-br) | [Ver datas e alertas](https://alerts.farview.top/pt-br/nintendo-museum?utm_source=github&utm_medium=referral&utm_campaign=nintendo_museum_guide&utm_content=readme_dates_pt-br) | [Ler](guides/pt-br.md) |
+| 한국어 | [닌텐도 뮤지엄 티켓 구매 가이드](https://alerts.farview.top/ko/ticket-guide?utm_source=github&utm_medium=referral&utm_campaign=nintendo_museum_guide&utm_content=readme_guide_ko) | [날짜 및 알림 확인](https://alerts.farview.top/ko/nintendo-museum?utm_source=github&utm_medium=referral&utm_campaign=nintendo_museum_guide&utm_content=readme_dates_ko) | [읽기](guides/ko.md) |
+| ไทย | [วิธีซื้อบัตรเข้าชม Nintendo Museum](https://alerts.farview.top/th/ticket-guide?utm_source=github&utm_medium=referral&utm_campaign=nintendo_museum_guide&utm_content=readme_guide_th) | [ดูวันเข้าชมและตั้งการแจ้งเตือน](https://alerts.farview.top/th/nintendo-museum?utm_source=github&utm_medium=referral&utm_campaign=nintendo_museum_guide&utm_content=readme_dates_th) | [อ่าน](guides/th.md) |
+| Français | [Guide d’achat des billets du musée Nintendo](https://alerts.farview.top/fr/ticket-guide?utm_source=github&utm_medium=referral&utm_campaign=nintendo_museum_guide&utm_content=readme_guide_fr) | [Voir les dates et les alertes](https://alerts.farview.top/fr/nintendo-museum?utm_source=github&utm_medium=referral&utm_campaign=nintendo_museum_guide&utm_content=readme_dates_fr) | [Lire](guides/fr.md) |
+| Italiano | [Guida all’acquisto dei biglietti del Museo Nintendo](https://alerts.farview.top/it/ticket-guide?utm_source=github&utm_medium=referral&utm_campaign=nintendo_museum_guide&utm_content=readme_guide_it) | [Vedi date e notifiche](https://alerts.farview.top/it/nintendo-museum?utm_source=github&utm_medium=referral&utm_campaign=nintendo_museum_guide&utm_content=readme_dates_it) | [Leggi](guides/it.md) |
+| हिन्दी | [Nintendo Museum के टिकट खरीदने की गाइड](https://alerts.farview.top/hi/ticket-guide?utm_source=github&utm_medium=referral&utm_campaign=nintendo_museum_guide&utm_content=readme_guide_hi) | [तारीखें और अलर्ट देखें](https://alerts.farview.top/hi/nintendo-museum?utm_source=github&utm_medium=referral&utm_campaign=nintendo_museum_guide&utm_content=readme_dates_hi) | [पढ़ें](guides/hi.md) |
 
 ## Video walkthroughs
 

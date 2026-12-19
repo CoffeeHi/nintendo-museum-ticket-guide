@@ -1,6 +1,6 @@
 # 任天堂博物馆购票指南
 
-[← GitHub](../README.md) · [English](en.md) · **简体中文** · [繁體中文](zh-tw.md) · [日本語](ja.md) · [Español](es.md) · [Deutsch](de.md) · [Português](pt-br.md) · [한국어](ko.md) · [ไทย](th.md) · [Français](fr.md) · [Italiano](it.md) · [हिन्दी](hi.md)
+[← GitHub](../README.md) · [English](en.md) · **简体中文** · [繁體中文](zh-tw.md) · [日本語](ja.md) · [Español](es.md) · [Deutsch](de.md) · [Português](pt-br.md) · [한국어](ko.md) · [ไทย](th.md) · [Français](fr.md) · [Italiano](it.md) · [हिन्दी](hi.md) · [Bahasa Indonesia](id.md) · [Русский](ru.md) · [Bahasa Melayu](ms.md)
 
 **[在 Visit Alerts 阅读网页版](https://alerts.farview.top/zh-cn/ticket-guide?utm_source=github&utm_medium=referral&utm_campaign=nintendo_museum_guide&utm_content=guide_top_zh-cn)** · 2026 年 12 月 18 日更新
 
@@ -34,9 +34,9 @@
 
 ## 购票前先看这五个问题
 
-**[没参加抽签也能买票吗？](#drawing)**
+**[抽签没中，或者没参加，还能买票吗？](#drawing)**
 
-可以。打开任天堂官方日历，在标有 On Sale 的月份选择有余票的日期和时段，先到先得。
+还有机会。参加过抽签的人可以登录任天堂票务站查看候补状态。无论是否参加过抽签，都可以在官方日历上查找标有 On Sale 的月份。有余票时可直接购买，先到先得。
 
 **[售罄后还会放票吗？](#sold-out)**
 
@@ -88,6 +88,8 @@
 
 抽签结束后，任天堂可能会公开出售余票，先到先得。没中签或没参加抽签都可以直接购买。余票放出时间不会提前公布，请查看官方日历上的实时票况。
 
+[任天堂官方说明 · 任天堂官方抽签、候补和入馆说明](https://museum.nintendo.com/en/visit-flow/index.html)
+
 <a href="../assets/sales.webp"><img src="../assets/sales.webp" width="680" alt="抽签与直接购买 · Ticket Availability"></a>
 
 <a name="sold-out"></a>
@@ -100,7 +102,7 @@
 
 ### Visit Alerts
 
-比如 12 月 19 日和 20 日都能去，就勾选「监控日期范围」，选中这两天。只要查到其中任意一天有票，系统就会立即发出通知。两天都有票时会分别提醒。请留意邮件，也可以在「设置」中开启 Telegram 或浏览器通知。
+如果连续两天都能去，可以勾选「监控日期范围」，选中这两天。只要查到其中任意一天有票，系统就会立即发出通知。两天都有票时会分别提醒。请留意邮件，也可以在「设置」中开启 Telegram 或浏览器通知。
 
 **[查看日期和余票提醒 ↗](https://alerts.farview.top/zh-cn/nintendo-museum?utm_source=github&utm_medium=referral&utm_campaign=nintendo_museum_guide&utm_content=sold_out_zh-cn)**
 
@@ -128,6 +130,8 @@
 符合条件的残障访客和一名陪同者均可享受每人 1,100 日元的优惠票价。未满 6 岁的儿童免费。入馆时须出示馆方认可的残障证明或 Mirairo ID。只买普通票时，优惠票区的数量保持为 0。
 
 <a href="../assets/access.webp"><img src="../assets/access.webp" width="680" alt="票价与优惠 · Prices for those with accessibility needs"></a>
+
+[任天堂官方说明 · 票价与优惠](https://museum.nintendo.com/en/guide/index.html)
 
 <a name="date-time"></a>
 
@@ -219,6 +223,8 @@
 
 > 电话通常响一声就会挂断，无须说话。验证通过后，网页会自动进入 Payment Method。
 
+[任天堂官方说明 · 电话验证](https://support-jp.nintendo.com/app/answers/detail/a_id/38477)
+
 <a name="payment"></a>
 
 ## 9. 在任天堂官网核对金额并付款
@@ -259,6 +265,8 @@
 
 > 入馆当天，非日本籍游客请向工作人员出示门票二维码和本人护照。请勿公开分享二维码。
 
+[任天堂官方说明 · 任天堂官方入馆要求](https://museum.nintendo.com/en/visit-flow/index.html?id=identification)
+
 <a name="faq"></a>
 
 ## 11. 常见问题
@@ -281,10 +289,10 @@
 
 ### 任天堂官方说明
 
-- [抽签、付款与入馆](https://museum.nintendo.com/en/guide/visit-flow/index.html)
+- [抽签、付款与入馆](https://museum.nintendo.com/en/visit-flow/index.html)
 - [票价与优惠](https://museum.nintendo.com/en/guide/index.html)
 - [电话验证](https://support-jp.nintendo.com/app/answers/detail/a_id/38477)
-- [任天堂官方入馆要求](https://museum.nintendo.com/en/guide/visit-flow/index.html?id=identification)
+- [任天堂官方入馆要求](https://museum.nintendo.com/en/visit-flow/index.html?id=identification)
 
 ---
 

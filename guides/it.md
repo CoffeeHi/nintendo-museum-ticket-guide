@@ -1,6 +1,6 @@
 # Guida all’acquisto dei biglietti del Museo Nintendo
 
-[← GitHub](../README.md) · [English](en.md) · [简体中文](zh-cn.md) · [繁體中文](zh-tw.md) · [日本語](ja.md) · [Español](es.md) · [Deutsch](de.md) · [Português](pt-br.md) · [한국어](ko.md) · [ไทย](th.md) · [Français](fr.md) · **Italiano** · [हिन्दी](hi.md)
+[← GitHub](../README.md) · [English](en.md) · [简体中文](zh-cn.md) · [繁體中文](zh-tw.md) · [日本語](ja.md) · [Español](es.md) · [Deutsch](de.md) · [Português](pt-br.md) · [한국어](ko.md) · [ไทย](th.md) · [Français](fr.md) · **Italiano** · [हिन्दी](hi.md) · [Bahasa Indonesia](id.md) · [Русский](ru.md) · [Bahasa Melayu](ms.md)
 
 **[Leggi la guida su Visit Alerts](https://alerts.farview.top/it/ticket-guide?utm_source=github&utm_medium=referral&utm_campaign=nintendo_museum_guide&utm_content=guide_top_it)** · Aggiornato il 18 dicembre 2026
 
@@ -34,9 +34,9 @@ Videoguida · [English](https://www.youtube.com/watch?v=EH6gJFWIz1o) · [简体�
 
 ## I biglietti del Museo Nintendo in cinque domande
 
-**[Posso comprare i biglietti senza partecipare al sorteggio?](#drawing)**
+**[Posso comprare i biglietti se non ho vinto il sorteggio o non ho partecipato?](#drawing)**
 
-Sì. Cerca On Sale sul calendario di Nintendo. I biglietti rimasti si possono acquistare in ordine di arrivo, fino a esaurimento.
+Sì, se ci sono posti liberi. Se hai partecipato, accedi alla biglietteria Nintendo e verifica se sei in lista d’attesa. Nei mesi contrassegnati da On Sale sul calendario ufficiale chiunque può acquistare i biglietti rimasti, in ordine di arrivo.
 
 **[I biglietti esauriti possono tornare disponibili?](#sold-out)**
 
@@ -88,6 +88,8 @@ Puoi presentare una sola domanda per sorteggio. Per cambiare le preferenze, annu
 
 Dopo il sorteggio Nintendo può mettere in vendita i biglietti rimasti, in ordine di arrivo. Puoi acquistarli anche se non hai partecipato al sorteggio o se non hai vinto. Gli orari di messa in vendita non vengono annunciati in anticipo. Controlla la disponibilità sul calendario ufficiale.
 
+[Informazioni ufficiali · Regole Nintendo per sorteggio, lista d’attesa e ingresso](https://museum.nintendo.com/en/visit-flow/index.html)
+
 <a href="../assets/sales.webp"><img src="../assets/sales.webp" width="680" alt="Sorteggio o vendita diretta · Ticket Availability"></a>
 
 <a name="sold-out"></a>
@@ -100,7 +102,7 @@ Se qualcuno annulla la prenotazione, possono liberarsi dei posti. Ricontrolla il
 
 ### Visit Alerts
 
-Per esempio, se puoi andare sia il 19 che il 20 dicembre, spunta «Monitora un intervallo di date» e seleziona i due giorni. Appena troviamo biglietti per uno dei due giorni, ti avvisiamo. Se si liberano posti per entrambi, ricevi due notifiche separate. Controlla la tua email o attiva le notifiche di Telegram o del browser in Impostazioni.
+Se ti vanno bene due giorni consecutivi, spunta «Monitora un intervallo di date» e seleziona i due giorni. Appena troviamo biglietti per uno dei due giorni, ti avvisiamo. Se si liberano posti per entrambi, ricevi due notifiche separate. Controlla la tua email o attiva le notifiche di Telegram o del browser in Impostazioni.
 
 **[Vedi date e notifiche ↗](https://alerts.farview.top/it/nintendo-museum?utm_source=github&utm_medium=referral&utm_campaign=nintendo_museum_guide&utm_content=sold_out_it)**
 
@@ -128,6 +130,8 @@ Puoi acquistare fino a otto biglietti per ordine. I bambini fino a 11 anni compr
 Le persone con disabilità che hanno diritto alla riduzione e un accompagnatore per ciascuna pagano ¥1.100 a testa. I bambini sotto i sei anni entrano gratis. Porta un certificato di disabilità accettato dal museo o il tuo Mirairo ID. Se acquisti biglietti a tariffa ordinaria, lascia a zero le quantità in questa sezione.
 
 <a href="../assets/access.webp"><img src="../assets/access.webp" width="680" alt="Prezzi e riduzioni · Prices for those with accessibility needs"></a>
+
+[Informazioni ufficiali · Prezzi e riduzioni](https://museum.nintendo.com/en/guide/index.html)
 
 <a name="date-time"></a>
 
@@ -219,6 +223,8 @@ Usa il numero sotto Outside Japan. Se lo componi a mano, togli lo zero iniziale 
 
 > Di solito la chiamata si chiude dopo uno squillo. Non devi parlare. Al termine della verifica si apre automaticamente la pagina Payment Method.
 
+[Informazioni ufficiali · Verifica telefonica](https://support-jp.nintendo.com/app/answers/detail/a_id/38477)
+
 <a name="payment"></a>
 
 ## 9. Completa il pagamento sul sito di Nintendo
@@ -259,6 +265,8 @@ Nintendo ti invia un’email quando puoi generare i codici. Apri Review Tickets 
 
 > Il giorno della visita ogni visitatore straniero deve mostrare il codice QR del biglietto e il proprio passaporto. Non condividere il codice.
 
+[Informazioni ufficiali · Requisiti di ingresso di Nintendo](https://museum.nintendo.com/en/visit-flow/index.html?id=identification)
+
 <a name="faq"></a>
 
 ## 11. Domande frequenti
@@ -281,10 +289,10 @@ Controlla di aver effettuato l’accesso con l’account usato per l’acquisto.
 
 ### Informazioni ufficiali
 
-- [Sorteggio, pagamento e ingresso](https://museum.nintendo.com/en/guide/visit-flow/index.html)
+- [Sorteggio, pagamento e ingresso](https://museum.nintendo.com/en/visit-flow/index.html)
 - [Prezzi e riduzioni](https://museum.nintendo.com/en/guide/index.html)
 - [Verifica telefonica](https://support-jp.nintendo.com/app/answers/detail/a_id/38477)
-- [Requisiti di ingresso di Nintendo](https://museum.nintendo.com/en/guide/visit-flow/index.html?id=identification)
+- [Requisiti di ingresso di Nintendo](https://museum.nintendo.com/en/visit-flow/index.html?id=identification)
 
 ---
 

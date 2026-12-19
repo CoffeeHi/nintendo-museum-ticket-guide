@@ -1,6 +1,6 @@
 # 任天堂博物館購票指南
 
-[← GitHub](../README.md) · [English](en.md) · [简体中文](zh-cn.md) · **繁體中文** · [日本語](ja.md) · [Español](es.md) · [Deutsch](de.md) · [Português](pt-br.md) · [한국어](ko.md) · [ไทย](th.md) · [Français](fr.md) · [Italiano](it.md) · [हिन्दी](hi.md)
+[← GitHub](../README.md) · [English](en.md) · [简体中文](zh-cn.md) · **繁體中文** · [日本語](ja.md) · [Español](es.md) · [Deutsch](de.md) · [Português](pt-br.md) · [한국어](ko.md) · [ไทย](th.md) · [Français](fr.md) · [Italiano](it.md) · [हिन्दी](hi.md) · [Bahasa Indonesia](id.md) · [Русский](ru.md) · [Bahasa Melayu](ms.md)
 
 **[在 Visit Alerts 閱讀網頁版](https://alerts.farview.top/zh-tw/ticket-guide?utm_source=github&utm_medium=referral&utm_campaign=nintendo_museum_guide&utm_content=guide_top_zh-tw)** · 更新日期為 2026 年 12 月 18 日
 
@@ -34,9 +34,9 @@
 
 ## 購票重點
 
-**[沒報名抽籤也能買票嗎？](#drawing)**
+**[沒中籤或錯過抽籤，還能買票嗎？](#drawing)**
 
-可以。官網日曆上標示 On Sale 的月份，只要有餘票就能直接購買，先搶先得。
+還有機會。已報名的人可登入任天堂售票網站查看候補狀態。不論是否參加抽籤，官網日曆上標示 On Sale 的月份只要有餘票，就能直接購買，先搶先得。
 
 **[售完後還有機會買到票嗎？](#sold-out)**
 
@@ -88,6 +88,8 @@
 
 抽籤結束後，任天堂可能會釋出餘票，先搶先得。沒中籤或沒報名抽籤都能直接購買。餘票釋出的時間不會事先公布，請查看官網日曆上的即時票況。
 
+[任天堂官方說明 · 任天堂官方抽籤、候補和入館說明](https://museum.nintendo.com/en/visit-flow/index.html)
+
 <a href="../assets/sales.webp"><img src="../assets/sales.webp" width="680" alt="抽籤與一般售票 · Ticket Availability"></a>
 
 <a name="sold-out"></a>
@@ -100,7 +102,7 @@
 
 ### Visit Alerts
 
-例如 12 月 19 日、20 日都能去，就勾選「追蹤日期範圍」，選取這兩天。只要查到其中任何一天有餘票，系統就會立即通知你。兩天都有票時會分別發送提醒。請留意電子郵件，也可以在「設定」中開啟 Telegram 或瀏覽器通知。
+如果連續兩天都能去，可以勾選「追蹤日期範圍」，選取這兩天。只要查到其中任何一天有餘票，系統就會立即通知你。兩天都有票時會分別發送提醒。請留意電子郵件，也可以在「設定」中開啟 Telegram 或瀏覽器通知。
 
 **[查看日期和餘票提醒 ↗](https://alerts.farview.top/zh-tw/nintendo-museum?utm_source=github&utm_medium=referral&utm_campaign=nintendo_museum_guide&utm_content=sold_out_zh-tw)**
 
@@ -128,6 +130,8 @@
 符合資格的身心障礙訪客及一名陪同者皆可享有每人 1,100 日圓的優惠票價。未滿 6 歲的兒童免費。入館時須出示館方認可的身心障礙證明或 Mirairo ID。只買一般票時，優惠票區的張數維持為 0。
 
 <a href="../assets/access.webp"><img src="../assets/access.webp" width="680" alt="票價與優惠 · Prices for those with accessibility needs"></a>
+
+[任天堂官方說明 · 票價與優惠](https://museum.nintendo.com/en/guide/index.html)
 
 <a name="date-time"></a>
 
@@ -219,6 +223,8 @@
 
 > 電話通常響一聲就會掛斷，無須說話。驗證通過後，網頁會自動跳到 Payment Method。
 
+[任天堂官方說明 · 電話驗證](https://support-jp.nintendo.com/app/answers/detail/a_id/38477)
+
 <a name="payment"></a>
 
 ## 9. 在任天堂官網核對金額並付款
@@ -259,6 +265,8 @@
 
 > 入館當天，非日本籍旅客請向工作人員出示門票 QR Code 和本人護照。請勿公開分享 QR Code。
 
+[任天堂官方說明 · 任天堂官方入館要求](https://museum.nintendo.com/en/visit-flow/index.html?id=identification)
+
 <a name="faq"></a>
 
 ## 11. 常見問題
@@ -281,10 +289,10 @@
 
 ### 任天堂官方說明
 
-- [抽籤、付款與入館](https://museum.nintendo.com/en/guide/visit-flow/index.html)
+- [抽籤、付款與入館](https://museum.nintendo.com/en/visit-flow/index.html)
 - [票價與優惠](https://museum.nintendo.com/en/guide/index.html)
 - [電話驗證](https://support-jp.nintendo.com/app/answers/detail/a_id/38477)
-- [任天堂官方入館要求](https://museum.nintendo.com/en/guide/visit-flow/index.html?id=identification)
+- [任天堂官方入館要求](https://museum.nintendo.com/en/visit-flow/index.html?id=identification)
 
 ---
 

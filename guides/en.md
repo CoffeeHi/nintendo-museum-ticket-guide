@@ -1,10 +1,10 @@
-# Nintendo Museum ticket guide
+# How to Buy Nintendo Museum Tickets With or Without the Lottery
 
-[← GitHub](../README.md) · **English** · [简体中文](zh-cn.md) · [繁體中文](zh-tw.md) · [日本語](ja.md) · [Español](es.md) · [Deutsch](de.md) · [Português](pt-br.md) · [한국어](ko.md) · [ไทย](th.md) · [Français](fr.md) · [Italiano](it.md) · [हिन्दी](hi.md)
+[← GitHub](../README.md) · **English** · [简体中文](zh-cn.md) · [繁體中文](zh-tw.md) · [日本語](ja.md) · [Español](es.md) · [Deutsch](de.md) · [Português](pt-br.md) · [한국어](ko.md) · [ไทย](th.md) · [Français](fr.md) · [Italiano](it.md) · [हिन्दी](hi.md) · [Bahasa Indonesia](id.md) · [Русский](ru.md) · [Bahasa Melayu](ms.md)
 
-**[Read on Visit Alerts](https://alerts.farview.top/en/ticket-guide?utm_source=github&utm_medium=referral&utm_campaign=nintendo_museum_guide&utm_content=guide_top_en)** · Updated 18 December 2026
+**[Read on Visit Alerts](https://alerts.farview.top/en/ticket-guide?utm_source=github&utm_medium=referral&utm_campaign=nintendo_museum_guide&utm_content=guide_top_en)** · Updated 19 December 2026
 
-From the ticket drawing to the museum gate in Uji. Follow the English booking screens, or jump straight to the step you’re on.
+Planning a visit to the Nintendo Museum in Uji, Kyoto? Apply for the lottery three months before your visit month, or look for remaining tickets under On Sale. The screenshots below show how to book directly with Nintendo.
 
 > **Sold out?** [Check dates and alerts ↗](https://alerts.farview.top/en/nintendo-museum?utm_source=github&utm_medium=referral&utm_campaign=nintendo_museum_guide&utm_content=guide_dates_en)
 
@@ -34,13 +34,13 @@ Video walkthrough · [English](https://www.youtube.com/watch?v=EH6gJFWIz1o) · [
 
 ## Nintendo Museum tickets at a glance
 
-**[Can I buy tickets without entering the drawing?](#drawing)**
+**[Can I buy Nintendo Museum tickets without winning the lottery?](#drawing)**
 
-Yes. Look for On Sale on Nintendo’s calendar. Remaining tickets are sold on a first-come, first-served basis.
+Yes, if tickets remain. Open the official calendar, choose a month marked On Sale and select an available time slot. There are no same-day sales.
 
-**[Can a sold-out date reopen?](#sold-out)**
+**[When do sold-out tickets go back on sale?](#sold-out)**
 
-Yes. Cancellations can free up tickets, but there’s no guarantee or fixed release time.
+There is no fixed time for cancellations. A date can reopen, but there’s no guarantee. Check the public calendar even if you’re on the waitlist.
 
 **[How can I get ticket alerts?](#alerts)**
 
@@ -72,7 +72,19 @@ Sign in with a free Nintendo Account using Sign In / Register. Have everyone’s
 
 <a name="drawing"></a>
 
-## 2. Should I enter the drawing or buy directly?
+## 2. How to buy Nintendo Museum tickets with or without the lottery
+
+**Applications are open**
+
+Choose Drawing. You can request up to three entry times in one application.
+
+**You’re on the waitlist**
+
+Check Drawing Entries. Nintendo emails selected applicants about a week after the results. You won’t get a rejection email if you aren’t selected from the waitlist.
+
+**You missed the lottery or weren’t selected**
+
+Look for On Sale on the public calendar. You don’t need a lottery entry to buy remaining tickets.
 
 ### Drawing
 
@@ -80,27 +92,29 @@ Apply three months before the month of your visit. For a visit in March, enter t
 
 <a href="../assets/drawing.webp"><img src="../assets/drawing.webp" width="601" alt="Drawing or direct sale · Visit Time Preferences"></a>
 
-Enter once per drawing. To change your choices during the application period, cancel and reapply. Check Drawing Entries and your email from the afternoon of the first day of the following month.
+Enter once per drawing. To change your choices before applications close, cancel and reapply. From the afternoon of the first day of the next month, check Drawing Entries and the email linked to your Nintendo Account.
 
-> If selected, pay by 23:59 on the 7th of the results month. Nintendo may contact people on the waitlist about a week after the results. If selected from the waitlist, follow the email and pay by the 14th. All times are in Japan time.
+> For a March visit, enter in December and check the result on January 1. If selected, pay by January 7 at 23:59. If selected from the waitlist, pay by January 14. All dates and times are in Japan time.
 
 ### On Sale
 
-After the drawing, any remaining tickets may go on sale on a first-come, first-served basis. You can buy them even if you missed the drawing. Release times aren’t announced in advance. Check the official calendar for availability.
+After the drawing, Nintendo may release remaining or canceled tickets for visits up to two months ahead. Check the announcements on the ticketing site, then open a month marked On Sale. Select an available day and entry time before someone else books it.
+
+[Official information · Nintendo’s drawing, waitlist and entry rules](https://museum.nintendo.com/en/visit-flow/index.html)
 
 <a href="../assets/sales.webp"><img src="../assets/sales.webp" width="680" alt="Drawing or direct sale · Ticket Availability"></a>
 
 <a name="sold-out"></a>
 
-## 3. What if the date is sold out?
+## 3. Can I get Nintendo Museum tickets after a date sells out?
 
-Cancellations can open up places. Check the official calendar again or set an alert for a date or range. Visit Alerts checks public sales only. Sign in to Nintendo to check your personal waitlist status.
+A cancellation can free up a time slot. Check the calendar again or track several dates if your plans are flexible. Visit Alerts checks public availability only. To check a personal waitlist result, sign in to Nintendo’s ticketing site.
 
 <a name="alerts"></a>
 
 ### Visit Alerts
 
-If you can visit on December 19 or 20, tick Monitoring date range and select both days. As soon as we find tickets for either date, we’ll alert you. If both open up, you’ll get a separate alert for each day. Check your email or enable Telegram or browser notifications in Settings.
+If Saturday or Sunday works, select Monitoring date range and choose both dates. When either day opens up, you’ll get an email for that date. You can also enable Telegram or browser notifications in Settings.
 
 **[Check dates and alerts ↗](https://alerts.farview.top/en/nintendo-museum?utm_source=github&utm_medium=referral&utm_campaign=nintendo_museum_guide&utm_content=sold_out_en)**
 
@@ -129,9 +143,11 @@ Eligible visitors with disabilities and one companion each pay ¥1,100. Children
 
 <a href="../assets/access.webp"><img src="../assets/access.webp" width="680" alt="Ticket prices · Prices for those with accessibility needs"></a>
 
+[Official information · Prices and discounts](https://museum.nintendo.com/en/guide/index.html)
+
 <a name="date-time"></a>
 
-## 5. How to buy first-come, first-served tickets
+## 5. How to book first-come, first-served tickets online
 
 Select the month. A circle means a time slot is available. A dash means sold out. Try another date if you see a cross. Buy in advance. There are no same-day sales.
 
@@ -201,7 +217,7 @@ Check Visitor 1, then enter every companion’s name under the correct ticket ty
 
 ## 8. Verify by phone
 
-Select Verify My Identity, check Your Phone Number and enable caller ID. Have the phone ready before you select Next. Call from the registered number before the separate timer runs out.
+Select Verify My Identity and check Your Phone Number. On a dual-SIM phone, select the line you registered and enable caller ID. Have the phone ready before you select Next. You need to make the call before the separate timer expires.
 
 <a href="../assets/verify.webp"><img src="../assets/verify.webp" width="680" alt="Phone verification · Verify My Identity"></a>
 
@@ -218,6 +234,8 @@ Use the number under Outside Japan. If dialling manually, drop the leading zero 
 <a href="../assets/dial.webp"><img src="../assets/dial.webp" width="680" alt="Phone verification · Outside Japan"></a>
 
 > The call usually ends after one ring. You don’t need to speak. Once verified, the site opens Payment Method automatically.
+
+[Official information · Phone verification](https://support-jp.nintendo.com/app/answers/detail/a_id/38477)
 
 <a name="payment"></a>
 
@@ -259,6 +277,8 @@ Nintendo emails you when your tickets are ready to issue. Open Review Tickets an
 
 > On the day of your visit, non-Japanese visitors must show their ticket QR code and their own passport. Keep the code private.
 
+[Official information · Nintendo’s entry requirements](https://museum.nintendo.com/en/visit-flow/index.html?id=identification)
+
 <a name="faq"></a>
 
 ## 11. Common questions
@@ -281,10 +301,10 @@ Check that you signed in with the purchasing account. Issuing opens at 2:00 PM J
 
 ### Official information
 
-- [Drawing, payment and entry](https://museum.nintendo.com/en/guide/visit-flow/index.html)
+- [Drawing, payment and entry](https://museum.nintendo.com/en/visit-flow/index.html)
 - [Prices and discounts](https://museum.nintendo.com/en/guide/index.html)
 - [Phone verification](https://support-jp.nintendo.com/app/answers/detail/a_id/38477)
-- [Nintendo’s entry requirements](https://museum.nintendo.com/en/guide/visit-flow/index.html?id=identification)
+- [Nintendo’s entry requirements](https://museum.nintendo.com/en/visit-flow/index.html?id=identification)
 
 ---
 

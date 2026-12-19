@@ -1,10 +1,10 @@
-# Guía de entradas para el Nintendo Museum
+# Cómo comprar boletos para el Museo Nintendo con o sin sorteo
 
-[← GitHub](../README.md) · [English](en.md) · [简体中文](zh-cn.md) · [繁體中文](zh-tw.md) · [日本語](ja.md) · **Español** · [Deutsch](de.md) · [Português](pt-br.md) · [한국어](ko.md) · [ไทย](th.md) · [Français](fr.md) · [Italiano](it.md) · [हिन्दी](hi.md)
+[← GitHub](../README.md) · [English](en.md) · [简体中文](zh-cn.md) · [繁體中文](zh-tw.md) · [日本語](ja.md) · **Español** · [Deutsch](de.md) · [Português](pt-br.md) · [한국어](ko.md) · [ไทย](th.md) · [Français](fr.md) · [Italiano](it.md) · [हिन्दी](hi.md) · [Bahasa Indonesia](id.md) · [Русский](ru.md) · [Bahasa Melayu](ms.md)
 
-**[Leer en Visit Alerts](https://alerts.farview.top/es/ticket-guide?utm_source=github&utm_medium=referral&utm_campaign=nintendo_museum_guide&utm_content=guide_top_es)** · Actualizado el 18 de diciembre de 2026
+**[Leer en Visit Alerts](https://alerts.farview.top/es/ticket-guide?utm_source=github&utm_medium=referral&utm_campaign=nintendo_museum_guide&utm_content=guide_top_es)** · Actualizado el 19 de diciembre de 2026
 
-Desde el sorteo hasta la entrada al museo en Uji. Sigue las capturas del sitio de Nintendo en inglés o ve directamente al paso que necesites.
+¿Buscas boletos para el Nintendo Museum en Uji, cerca de Kioto? Puedes participar en el sorteo tres meses antes del mes de tu visita o comprar las entradas que queden en On Sale. Aquí puedes seguir cada paso con capturas de la web oficial en inglés.
 
 > **¿Se han agotado las entradas?** [Consultar fechas y alertas ↗](https://alerts.farview.top/es/nintendo-museum?utm_source=github&utm_medium=referral&utm_campaign=nintendo_museum_guide&utm_content=guide_dates_es)
 
@@ -16,7 +16,7 @@ Guía en vídeo · [English](https://www.youtube.com/watch?v=EH6gJFWIz1o) · [�
 
 ## Índice
 
-[La compra en cinco preguntas](#quick-answers)
+[Boletos para el Museo Nintendo en cinco preguntas](#quick-answers)
 
 1. [Sitios oficiales](#official)
 2. [Sorteo o compra directa](#drawing)
@@ -32,15 +32,15 @@ Guía en vídeo · [English](https://www.youtube.com/watch?v=EH6gJFWIz1o) · [�
 
 <a name="quick-answers"></a>
 
-## La compra en cinco preguntas
+## Boletos para el Museo Nintendo en cinco preguntas
 
-**[¿Puedo comprar entradas sin participar en el sorteo?](#drawing)**
+**[¿Puedo comprar boletos para el Museo Nintendo sin ganar el sorteo?](#drawing)**
 
-Sí. Busca On Sale en el calendario oficial de Nintendo para comprar las entradas restantes por orden de llegada.
+Sí, si quedan entradas. Abre el calendario oficial, busca un mes con la etiqueta On Sale y elige un horario disponible. No hay venta para el mismo día.
 
-**[¿Puede volver a haber entradas si se han agotado?](#sold-out)**
+**[¿Cuándo vuelven a salir entradas agotadas?](#sold-out)**
 
-Sí, por ejemplo, si alguien cancela su reserva. No hay un horario fijo ni garantía de que vuelvan a quedar plazas.
+No hay una hora fija para las cancelaciones. Una fecha puede volver a tener entradas, aunque no está garantizado. Revisa la venta pública incluso si estás en lista de espera.
 
 **[¿Cómo recibo avisos de disponibilidad?](#alerts)**
 
@@ -72,7 +72,19 @@ En Sign In / Register, inicia sesión con tu cuenta Nintendo gratuita. Ten a man
 
 <a name="drawing"></a>
 
-## 2. ¿Participo en el sorteo o compro directamente?
+## 2. Cómo comprar boletos para el Museo Nintendo con o sin sorteo
+
+**El sorteo sigue abierto**
+
+Elige Drawing. Puedes solicitar hasta tres horarios de entrada en una sola inscripción.
+
+**Estás en la lista de espera**
+
+Revisa Drawing Entries. Nintendo avisa por correo a los seleccionados aproximadamente una semana después de los resultados. Si no te seleccionan de la lista, no recibirás otro correo.
+
+**No participaste o no ganaste**
+
+Busca On Sale en el calendario público. No necesitas haber participado para comprar los boletos restantes.
 
 ### Drawing
 
@@ -82,25 +94,27 @@ Inscríbete tres meses antes del mes de la visita. Si quieres ir en marzo, parti
 
 Solo puedes presentar una solicitud por sorteo. Si quieres cambiarla durante el plazo de inscripción, cancélala y presenta otra. Consulta Drawing Entries y tu correo a partir de la tarde del día 1 del mes siguiente.
 
-> Si te seleccionan, paga a más tardar a las 23:59 del día 7 del mes de los resultados. Nintendo puede avisar a personas de la lista de espera aproximadamente una semana después de publicar los resultados. Si recibes ese aviso, sigue las instrucciones del correo y paga como máximo el día 14. Todos los plazos se rigen por la hora de Japón.
+> Por ejemplo, para visitar el museo en marzo, participa en diciembre y revisa el resultado el 1 de enero. Si ganas, paga a más tardar el 7 de enero a las 23:59. Si te seleccionan de la lista de espera, paga como máximo el 14 de enero. Las fechas y horas corresponden a Japón.
 
 ### On Sale
 
-Tras el sorteo, Nintendo puede poner a la venta las entradas restantes por orden de llegada. Puedes comprarlas aunque no hayas participado en el sorteo. No se anuncia de antemano cuándo habrá más entradas. Consulta la disponibilidad en el calendario oficial.
+Después del sorteo, Nintendo puede ofrecer entradas restantes o liberadas por cancelaciones para visitas con hasta dos meses de anticipación. Consulta los avisos de la web oficial y abre un mes marcado como On Sale. Elige una fecha y un horario disponibles. Se venden por orden de llegada.
+
+[Información oficial · Normas de Nintendo sobre el sorteo, la lista de espera y el acceso al museo](https://museum.nintendo.com/en/visit-flow/index.html)
 
 <a href="../assets/sales.webp"><img src="../assets/sales.webp" width="680" alt="Sorteo o compra directa · Ticket Availability"></a>
 
 <a name="sold-out"></a>
 
-## 3. ¿Se han agotado las entradas para tu fecha?
+## 3. ¿Qué hago si se agotaron los boletos para el Museo Nintendo?
 
-Las cancelaciones pueden liberar plazas. Vuelve a consultar el calendario oficial o configura una alerta para un día o un intervalo de fechas. Visit Alerts solo consulta la venta al público. Para ver tu estado en la lista de espera, inicia sesión en el sitio de Nintendo.
+Si alguien cancela, puede volver a aparecer un horario disponible. Revisa el calendario o elige varias fechas si tienes flexibilidad. Visit Alerts solo consulta la venta pública. Para saber si te seleccionaron de la lista de espera, entra en el sitio de Nintendo con tu cuenta.
 
 <a name="alerts"></a>
 
 ### Visit Alerts
 
-Si puedes ir el 19 o el 20 de diciembre, marca «Intervalo de fechas de visita» y selecciona ambos días. En cuanto detectemos entradas para cualquiera de ellos, recibirás una alerta para esa fecha. Si hay entradas para los dos días, recibirás dos avisos. Revisa tu correo o activa las notificaciones de Telegram o del navegador en Ajustes.
+Si puedes ir el sábado o el domingo, activa la opción para seguir un intervalo de fechas y selecciona ambos días. Recibirás un correo por cada fecha que vuelva a tener entradas. También puedes activar Telegram o las notificaciones del navegador en Ajustes.
 
 **[Consultar fechas y alertas ↗](https://alerts.farview.top/es/nintendo-museum?utm_source=github&utm_medium=referral&utm_campaign=nintendo_museum_guide&utm_content=sold_out_es)**
 
@@ -129,9 +143,11 @@ La tarifa de 1100 yenes por persona se aplica a los visitantes con discapacidad 
 
 <a href="../assets/access.webp"><img src="../assets/access.webp" width="680" alt="Precios · Prices for those with accessibility needs"></a>
 
+[Información oficial · Precios y descuentos](https://museum.nintendo.com/en/guide/index.html)
+
 <a name="date-time"></a>
 
-## 5. Cómo comprar entradas por orden de llegada
+## 5. Cómo comprar entradas disponibles en línea paso a paso
 
 Elige el mes. Un círculo indica que hay algún horario disponible y una raya indica que las entradas están agotadas. Si ves una cruz, prueba con otra fecha. Compra con antelación, ya que no se venden entradas para el mismo día.
 
@@ -201,7 +217,7 @@ Revisa los datos de Visitor 1 y escribe el nombre de cada acompañante en el tip
 
 ## 8. Verifica tu identidad por teléfono
 
-Pulsa Verify My Identity y revisa Your Phone Number. Asegúrate de que tu número sea visible al llamar. Ten el teléfono listo antes de pulsar Next. Llama desde el número registrado antes de que termine la cuenta atrás de la verificación.
+Pulsa Verify My Identity y revisa Your Phone Number. Si tu teléfono tiene dos líneas, elige la que registraste y activa el identificador de llamadas. Ten el teléfono listo antes de pulsar Next. Llama antes de que termine la cuenta atrás de la verificación.
 
 <a href="../assets/verify.webp"><img src="../assets/verify.webp" width="680" alt="Verificación telefónica · Verify My Identity"></a>
 
@@ -218,6 +234,8 @@ Usa el número de Outside Japan. Si lo marcas a mano, quita el primer cero y añ
 <a href="../assets/dial.webp"><img src="../assets/dial.webp" width="680" alt="Verificación telefónica · Outside Japan"></a>
 
 > La llamada suele cortarse tras un tono. No hace falta hablar. Una vez verificada tu identidad, se abrirá automáticamente la página Payment Method.
+
+[Información oficial · Verificación telefónica](https://support-jp.nintendo.com/app/answers/detail/a_id/38477)
 
 <a name="payment"></a>
 
@@ -259,6 +277,8 @@ Nintendo te avisará por correo cuando puedas generar los códigos. Abre Review 
 
 > El día de la visita, quienes no tengan nacionalidad japonesa deberán mostrar el código QR de su entrada y su propio pasaporte. No publiques el código.
 
+[Información oficial · Requisitos de acceso de Nintendo](https://museum.nintendo.com/en/visit-flow/index.html?id=identification)
+
 <a name="faq"></a>
 
 ## 11. Preguntas frecuentes
@@ -281,10 +301,10 @@ Comprueba que hayas iniciado sesión con la cuenta que usaste para comprar. El c
 
 ### Información oficial
 
-- [Sorteo, pago y acceso](https://museum.nintendo.com/en/guide/visit-flow/index.html)
+- [Sorteo, pago y acceso](https://museum.nintendo.com/en/visit-flow/index.html)
 - [Precios y descuentos](https://museum.nintendo.com/en/guide/index.html)
 - [Verificación telefónica](https://support-jp.nintendo.com/app/answers/detail/a_id/38477)
-- [Requisitos de acceso de Nintendo](https://museum.nintendo.com/en/guide/visit-flow/index.html?id=identification)
+- [Requisitos de acceso de Nintendo](https://museum.nintendo.com/en/visit-flow/index.html?id=identification)
 
 ---
 

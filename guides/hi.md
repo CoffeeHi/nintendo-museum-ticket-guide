@@ -1,6 +1,6 @@
 # Nintendo Museum के टिकट खरीदने की गाइड
 
-[← GitHub](../README.md) · [English](en.md) · [简体中文](zh-cn.md) · [繁體中文](zh-tw.md) · [日本語](ja.md) · [Español](es.md) · [Deutsch](de.md) · [Português](pt-br.md) · [한국어](ko.md) · [ไทย](th.md) · [Français](fr.md) · [Italiano](it.md) · **हिन्दी**
+[← GitHub](../README.md) · [English](en.md) · [简体中文](zh-cn.md) · [繁體中文](zh-tw.md) · [日本語](ja.md) · [Español](es.md) · [Deutsch](de.md) · [Português](pt-br.md) · [한국어](ko.md) · [ไทย](th.md) · [Français](fr.md) · [Italiano](it.md) · **हिन्दी** · [Bahasa Indonesia](id.md) · [Русский](ru.md) · [Bahasa Melayu](ms.md)
 
 **[Visit Alerts पर वेब संस्करण पढ़ें](https://alerts.farview.top/hi/ticket-guide?utm_source=github&utm_medium=referral&utm_campaign=nintendo_museum_guide&utm_content=guide_top_hi)** · 18 दिसंबर 2026 को अपडेट किया गया
 
@@ -34,9 +34,9 @@
 
 ## टिकट खरीदने से पहले पाँच ज़रूरी सवाल
 
-**[क्या लॉटरी में हिस्सा लिए बिना टिकट खरीद सकते हैं?](#drawing)**
+**[लॉटरी में नाम नहीं आया या आवेदन नहीं किया, तो क्या टिकट मिल सकते हैं?](#drawing)**
 
-हाँ। Nintendo के कैलेंडर में On Sale देखें। बचे हुए टिकट पहले आओ, पहले पाओ के आधार पर मिलते हैं।
+हाँ, अगर टिकट बचे हों। अगर आपने आवेदन किया था, तो Nintendo की टिकट साइट पर साइन इन करके प्रतीक्षा सूची में अपनी स्थिति देखें। आधिकारिक कैलेंडर में On Sale वाले महीनों के बचे हुए टिकट कोई भी पहले आओ, पहले पाओ के आधार पर खरीद सकता है।
 
 **[क्या किसी तारीख के सारे टिकट बिकने के बाद फिर उपलब्ध हो सकते हैं?](#sold-out)**
 
@@ -88,6 +88,8 @@ Sign In / Register चुनकर अपने Nintendo Account से सा�
 
 लॉटरी के बाद Nintendo बचे हुए टिकट पहले आओ, पहले पाओ के आधार पर बेच सकता है। अगर आप लॉटरी में नहीं चुने गए या आवेदन नहीं किया था, तब भी इन्हें खरीद सकते हैं। बिक्री शुरू होने का समय पहले से नहीं बताया जाता। उपलब्धता के लिए आधिकारिक कैलेंडर देखें।
 
+[आधिकारिक जानकारी · लॉटरी, प्रतीक्षा सूची और प्रवेश के लिए Nintendo के नियम](https://museum.nintendo.com/en/visit-flow/index.html)
+
 <a href="../assets/sales.webp"><img src="../assets/sales.webp" width="680" alt="लॉटरी या सीधी खरीद · Ticket Availability"></a>
 
 <a name="sold-out"></a>
@@ -100,7 +102,7 @@ Sign In / Register चुनकर अपने Nintendo Account से सा�
 
 ### Visit Alerts
 
-मान लें कि आप 19 या 20 दिसंबर को जा सकते हैं। «कई लगातार तारीखों की निगरानी करें» पर टिक करके दोनों दिन चुनें। इनमें से किसी भी दिन के टिकट मिलते ही हम आपको सूचना भेजेंगे। दोनों दिन के टिकट उपलब्ध हों तो हर दिन के लिए अलग सूचना मिलेगी। अपना ईमेल देखें या सेटिंग में Telegram या ब्राउज़र सूचनाएँ चालू करें।
+मान लें कि लगातार दो दिनों में से किसी भी दिन आप जा सकते हैं। «कई लगातार तारीखों की निगरानी करें» पर टिक करके दोनों दिन चुनें। इनमें से किसी भी दिन के टिकट मिलते ही हम आपको सूचना भेजेंगे। दोनों दिन के टिकट उपलब्ध हों तो हर दिन के लिए अलग सूचना मिलेगी। अपना ईमेल देखें या सेटिंग में Telegram या ब्राउज़र सूचनाएँ चालू करें।
 
 **[तारीखें और अलर्ट देखें ↗](https://alerts.farview.top/hi/nintendo-museum?utm_source=github&utm_medium=referral&utm_campaign=nintendo_museum_guide&utm_content=sold_out_hi)**
 
@@ -128,6 +130,8 @@ Sign In / Register चुनकर अपने Nintendo Account से सा�
 पात्र दिव्यांग आगंतुक और उनके साथ आने वाले एक व्यक्ति के लिए टिकट की कीमत प्रति व्यक्ति ¥1,100 है। छह साल से कम उम्र के बच्चों का प्रवेश मुफ़्त है। संग्रहालय में मान्य दिव्यांगता प्रमाणपत्र या Mirairo ID साथ लाएँ। सामान्य टिकट खरीदते समय इस हिस्से में संख्या शून्य रहने दें।
 
 <a href="../assets/access.webp"><img src="../assets/access.webp" width="680" alt="टिकट के दाम · Prices for those with accessibility needs"></a>
+
+[आधिकारिक जानकारी · टिकट के दाम और रियायतें](https://museum.nintendo.com/en/guide/index.html)
 
 <a name="date-time"></a>
 
@@ -219,6 +223,8 @@ Outside Japan के नीचे दिया गया नंबर इस्�
 
 > आमतौर पर एक घंटी के बाद कॉल अपने आप कट जाती है। आपको कुछ बोलने की ज़रूरत नहीं होती। सत्यापन होते ही Payment Method पेज अपने आप खुल जाएगा।
 
+[आधिकारिक जानकारी · फ़ोन सत्यापन](https://support-jp.nintendo.com/app/answers/detail/a_id/38477)
+
 <a name="payment"></a>
 
 ## 9. Nintendo की वेबसाइट पर भुगतान पूरा करें
@@ -259,6 +265,8 @@ Confirm Details चुनें। तारीख, प्रवेश का �
 
 > यात्रा के दिन हर विदेशी आगंतुक को अपने टिकट का QR कोड और अपना पासपोर्ट दिखाना होगा। QR कोड किसी से साझा न करें।
 
+[आधिकारिक जानकारी · प्रवेश के लिए Nintendo की शर्तें](https://museum.nintendo.com/en/visit-flow/index.html?id=identification)
+
 <a name="faq"></a>
 
 ## 11. आम सवाल
@@ -281,10 +289,10 @@ Confirm Details चुनें। तारीख, प्रवेश का �
 
 ### आधिकारिक जानकारी
 
-- [लॉटरी, भुगतान और प्रवेश](https://museum.nintendo.com/en/guide/visit-flow/index.html)
+- [लॉटरी, भुगतान और प्रवेश](https://museum.nintendo.com/en/visit-flow/index.html)
 - [टिकट के दाम और रियायतें](https://museum.nintendo.com/en/guide/index.html)
 - [फ़ोन सत्यापन](https://support-jp.nintendo.com/app/answers/detail/a_id/38477)
-- [प्रवेश के लिए Nintendo की शर्तें](https://museum.nintendo.com/en/guide/visit-flow/index.html?id=identification)
+- [प्रवेश के लिए Nintendo की शर्तें](https://museum.nintendo.com/en/visit-flow/index.html?id=identification)
 
 ---
 

@@ -1,6 +1,6 @@
 # วิธีซื้อบัตรเข้าชม Nintendo Museum
 
-[← GitHub](../README.md) · [English](en.md) · [简体中文](zh-cn.md) · [繁體中文](zh-tw.md) · [日本語](ja.md) · [Español](es.md) · [Deutsch](de.md) · [Português](pt-br.md) · [한국어](ko.md) · **ไทย** · [Français](fr.md) · [Italiano](it.md) · [हिन्दी](hi.md)
+[← GitHub](../README.md) · [English](en.md) · [简体中文](zh-cn.md) · [繁體中文](zh-tw.md) · [日本語](ja.md) · [Español](es.md) · [Deutsch](de.md) · [Português](pt-br.md) · [한국어](ko.md) · **ไทย** · [Français](fr.md) · [Italiano](it.md) · [हिन्दी](hi.md) · [Bahasa Indonesia](id.md) · [Русский](ru.md) · [Bahasa Melayu](ms.md)
 
 **[อ่านฉบับเว็บบน Visit Alerts](https://alerts.farview.top/th/ticket-guide?utm_source=github&utm_medium=referral&utm_campaign=nintendo_museum_guide&utm_content=guide_top_th)** · อัปเดตเมื่อ 18 ธันวาคม ค.ศ. 2026
 
@@ -34,9 +34,9 @@
 
 ## 5 คำถามที่ควรรู้ก่อนซื้อบัตร
 
-**[ไม่ได้สมัครจับสลาก ยังซื้อบัตรได้ไหม](#drawing)**
+**[จับสลากไม่ผ่านหรือไม่ได้สมัคร ยังซื้อบัตรได้ไหม](#drawing)**
 
-ได้ เลือกเดือนที่มีคำว่า On Sale ในปฏิทินทางการของ Nintendo แล้วเลือกวันและรอบที่ยังมีบัตรว่าง บัตรที่เหลือจะขายแบบมาก่อนได้ก่อน
+ได้หากยังมีบัตรเหลือ หากสมัครจับสลากแล้ว ให้เข้าสู่ระบบเว็บไซต์จำหน่ายบัตรของ Nintendo เพื่อตรวจสอบสถานะรายชื่อสำรอง สำหรับเดือนที่ระบุว่า On Sale ในปฏิทินทางการ ทุกคนซื้อบัตรที่เหลือได้แบบมาก่อนได้ก่อน
 
 **[ถ้าบัตรหมดแล้ว จะมีโอกาสได้บัตรอีกไหม](#sold-out)**
 
@@ -88,6 +88,8 @@
 
 หลังการจับสลาก Nintendo อาจนำบัตรที่เหลือมาเปิดขายแบบมาก่อนได้ก่อน แม้ไม่ได้สมัครจับสลากหรือจับสลากไม่ผ่านก็ซื้อได้ ไม่มีการประกาศเวลาเปิดขายล่วงหน้า ให้ดูสถานะบัตรในปฏิทินทางการ
 
+[ข้อมูลทางการจาก Nintendo · กติกาการจับสลาก รายชื่อสำรอง และการเข้าชมของ Nintendo](https://museum.nintendo.com/en/visit-flow/index.html)
+
 <a href="../assets/sales.webp"><img src="../assets/sales.webp" width="680" alt="จับสลากหรือซื้อโดยตรง · Ticket Availability"></a>
 
 <a name="sold-out"></a>
@@ -100,7 +102,7 @@
 
 ### Visit Alerts
 
-ตัวอย่างเช่น หากไปได้ทั้งวันที่ 19 และ 20 ธันวาคม ให้ติ๊ก “ติดตามหลายวันในช่วงที่เลือก” แล้วเลือกทั้งสองวัน เมื่อพบบัตรว่างในวันใดวันหนึ่ง ระบบจะแจ้งให้ทราบทันที หากมีบัตรว่างทั้งสองวัน คุณจะได้รับการแจ้งเตือนแยกกันวันละรายการ คอยดูอีเมล หรือเปิดรับการแจ้งเตือนทาง Telegram หรือเบราว์เซอร์ในเมนูการตั้งค่า
+หากมีวันติดกันสองวันที่คุณสะดวกไปวันใดก็ได้ ให้ติ๊ก “ติดตามหลายวันในช่วงที่เลือก” แล้วเลือกทั้งสองวัน เมื่อพบบัตรว่างในวันใดวันหนึ่ง ระบบจะแจ้งให้ทราบทันที หากมีบัตรว่างทั้งสองวัน คุณจะได้รับการแจ้งเตือนแยกกันวันละรายการ คอยดูอีเมล หรือเปิดรับการแจ้งเตือนทาง Telegram หรือเบราว์เซอร์ในเมนูการตั้งค่า
 
 **[ดูวันเข้าชมและตั้งการแจ้งเตือน ↗](https://alerts.farview.top/th/nintendo-museum?utm_source=github&utm_medium=referral&utm_campaign=nintendo_museum_guide&utm_content=sold_out_th)**
 
@@ -128,6 +130,8 @@
 ผู้พิการที่เข้าเกณฑ์และผู้ติดตาม 1 คนซื้อบัตรได้ในราคาคนละ 1,100 เยน เด็กอายุต่ำกว่า 6 ปีเข้าฟรี โปรดนำเอกสารรับรองความพิการที่พิพิธภัณฑ์ยอมรับหรือ Mirairo ID มาแสดง หากซื้อเฉพาะบัตรราคาปกติ ให้คงจำนวนบัตรในส่วนนี้ไว้ที่ 0
 
 <a href="../assets/access.webp"><img src="../assets/access.webp" width="680" alt="ราคาบัตรและส่วนลด · Prices for those with accessibility needs"></a>
+
+[ข้อมูลทางการจาก Nintendo · ราคาบัตรและส่วนลด](https://museum.nintendo.com/en/guide/index.html)
 
 <a name="date-time"></a>
 
@@ -219,6 +223,8 @@
 
 > โดยปกติสายจะตัดเองหลังดังหนึ่งครั้ง ไม่ต้องพูดอะไร เมื่อยืนยันสำเร็จ เว็บไซต์จะเปิดหน้า Payment Method โดยอัตโนมัติ
 
+[ข้อมูลทางการจาก Nintendo · การยืนยันทางโทรศัพท์](https://support-jp.nintendo.com/app/answers/detail/a_id/38477)
+
 <a name="payment"></a>
 
 ## 9. ชำระเงินบนเว็บไซต์ของ Nintendo
@@ -259,6 +265,8 @@ Nintendo จะส่งอีเมลแจ้งเมื่อออกบ�
 
 > ในวันเข้าชม ผู้ที่ไม่มีสัญชาติญี่ปุ่นต้องแสดงคิวอาร์โค้ดของบัตรพร้อมหนังสือเดินทางของตนเอง เก็บคิวอาร์โค้ดไว้เป็นส่วนตัว
 
+[ข้อมูลทางการจาก Nintendo · ข้อกำหนดการเข้าชมของ Nintendo](https://museum.nintendo.com/en/visit-flow/index.html?id=identification)
+
 <a name="faq"></a>
 
 ## 11. คำถามที่พบบ่อย
@@ -281,10 +289,10 @@ Nintendo จะส่งอีเมลแจ้งเมื่อออกบ�
 
 ### ข้อมูลทางการจาก Nintendo
 
-- [การจับสลาก การชำระเงิน และการเข้าชม](https://museum.nintendo.com/en/guide/visit-flow/index.html)
+- [การจับสลาก การชำระเงิน และการเข้าชม](https://museum.nintendo.com/en/visit-flow/index.html)
 - [ราคาบัตรและส่วนลด](https://museum.nintendo.com/en/guide/index.html)
 - [การยืนยันทางโทรศัพท์](https://support-jp.nintendo.com/app/answers/detail/a_id/38477)
-- [ข้อกำหนดการเข้าชมของ Nintendo](https://museum.nintendo.com/en/guide/visit-flow/index.html?id=identification)
+- [ข้อกำหนดการเข้าชมของ Nintendo](https://museum.nintendo.com/en/visit-flow/index.html?id=identification)
 
 ---
 

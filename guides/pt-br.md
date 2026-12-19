@@ -1,6 +1,6 @@
 # Guia de ingressos do Nintendo Museum
 
-[← GitHub](../README.md) · [English](en.md) · [简体中文](zh-cn.md) · [繁體中文](zh-tw.md) · [日本語](ja.md) · [Español](es.md) · [Deutsch](de.md) · **Português** · [한국어](ko.md) · [ไทย](th.md) · [Français](fr.md) · [Italiano](it.md) · [हिन्दी](hi.md)
+[← GitHub](../README.md) · [English](en.md) · [简体中文](zh-cn.md) · [繁體中文](zh-tw.md) · [日本語](ja.md) · [Español](es.md) · [Deutsch](de.md) · **Português** · [한국어](ko.md) · [ไทย](th.md) · [Français](fr.md) · [Italiano](it.md) · [हिन्दी](hi.md) · [Bahasa Indonesia](id.md) · [Русский](ru.md) · [Bahasa Melayu](ms.md)
 
 **[Ler no Visit Alerts](https://alerts.farview.top/pt-br/ticket-guide?utm_source=github&utm_medium=referral&utm_campaign=nintendo_museum_guide&utm_content=guide_top_pt-br)** · Atualizado em 18 de dezembro de 2026
 
@@ -34,9 +34,9 @@ Guia em vídeo · [English](https://www.youtube.com/watch?v=EH6gJFWIz1o) · [简
 
 ## Cinco dúvidas sobre a compra
 
-**[Posso comprar ingressos sem participar do sorteio?](#drawing)**
+**[Posso comprar ingressos se não fui sorteado ou não participei?](#drawing)**
 
-Sim. Procure On Sale no calendário oficial da Nintendo para comprar os ingressos restantes por ordem de chegada.
+Sim, se houver vagas. Se participou, entre no site de ingressos da Nintendo para consultar sua situação na lista de espera. Nos meses marcados como On Sale no calendário oficial, qualquer pessoa pode comprar os ingressos restantes por ordem de chegada.
 
 **[Uma data esgotada pode voltar a ter vagas?](#sold-out)**
 
@@ -88,6 +88,8 @@ Cada sorteio permite uma inscrição. Para alterar suas escolhas enquanto as ins
 
 Depois do sorteio, a Nintendo pode vender os ingressos restantes por ordem de chegada. Mesmo quem não participou do sorteio pode comprar. A liberação de ingressos não é anunciada com antecedência. Consulte a disponibilidade no calendário oficial.
 
+[Informações oficiais · Regras da Nintendo para o sorteio, a lista de espera e a entrada](https://museum.nintendo.com/en/visit-flow/index.html)
+
 <a href="../assets/sales.webp"><img src="../assets/sales.webp" width="680" alt="Sorteio ou compra direta · Ticket Availability"></a>
 
 <a name="sold-out"></a>
@@ -100,7 +102,7 @@ Cancelamentos podem liberar vagas. Consulte o calendário oficial novamente ou c
 
 ### Visit Alerts
 
-Se puder ir em 19 ou 20 de dezembro, marque “Monitorar um intervalo de datas” e selecione os dois dias. Assim que detectarmos ingressos para qualquer um deles, você receberá um aviso para a data correspondente. Se houver vagas nos dois dias, chegará um aviso para cada data. Confira seu e-mail ou ative as notificações do Telegram ou do navegador em Configurações.
+Se você puder ir em qualquer um de dois dias seguidos, marque “Monitorar um intervalo de datas” e selecione os dois dias. Assim que detectarmos ingressos para qualquer um deles, você receberá um aviso para a data correspondente. Se houver vagas nos dois dias, chegará um aviso para cada data. Confira seu e-mail ou ative as notificações do Telegram ou do navegador em Configurações.
 
 **[Ver datas e alertas ↗](https://alerts.farview.top/pt-br/nintendo-museum?utm_source=github&utm_medium=referral&utm_campaign=nintendo_museum_guide&utm_content=sold_out_pt-br)**
 
@@ -128,6 +130,8 @@ Você pode comprar até oito ingressos por pedido. Crianças de até 11 anos dev
 Visitantes com deficiência que atendam aos critérios do museu e um acompanhante pagam 1.100 ienes por pessoa. Crianças menores de 6 anos entram de graça. Apresente um comprovante de deficiência aceito pelo museu ou o Mirairo ID. Para ingressos comuns, deixe os campos dessa seção em zero.
 
 <a href="../assets/access.webp"><img src="../assets/access.webp" width="680" alt="Preços · Prices for those with accessibility needs"></a>
+
+[Informações oficiais · Preços e descontos](https://museum.nintendo.com/en/guide/index.html)
 
 <a name="date-time"></a>
 
@@ -219,6 +223,8 @@ Use o número em Outside Japan. Se for discar manualmente, retire o primeiro zer
 
 > A ligação normalmente se encerra após um toque. Não é preciso falar. Assim que a verificação terminar, a página Payment Method abrirá automaticamente.
 
+[Informações oficiais · Verificação por telefone](https://support-jp.nintendo.com/app/answers/detail/a_id/38477)
+
 <a name="payment"></a>
 
 ## 9. Confirme o pagamento no site da Nintendo
@@ -259,6 +265,8 @@ A Nintendo envia um e-mail quando você já pode emitir os ingressos. Abra Revie
 
 > No dia da visita, quem não tem nacionalidade japonesa deve apresentar o código QR do ingresso e o próprio passaporte. Não divulgue o código.
 
+[Informações oficiais · Requisitos de entrada da Nintendo](https://museum.nintendo.com/en/visit-flow/index.html?id=identification)
+
 <a name="faq"></a>
 
 ## 11. Dúvidas frequentes
@@ -281,10 +289,10 @@ Confira se você entrou com a mesma conta usada na compra. A emissão começa à
 
 ### Informações oficiais
 
-- [Sorteio, pagamento e entrada](https://museum.nintendo.com/en/guide/visit-flow/index.html)
+- [Sorteio, pagamento e entrada](https://museum.nintendo.com/en/visit-flow/index.html)
 - [Preços e descontos](https://museum.nintendo.com/en/guide/index.html)
 - [Verificação por telefone](https://support-jp.nintendo.com/app/answers/detail/a_id/38477)
-- [Requisitos de entrada da Nintendo](https://museum.nintendo.com/en/guide/visit-flow/index.html?id=identification)
+- [Requisitos de entrada da Nintendo](https://museum.nintendo.com/en/visit-flow/index.html?id=identification)
 
 ---
 

@@ -1,6 +1,6 @@
 # ニンテンドーミュージアムのチケット購入ガイド
 
-[← GitHub](../README.md) · [English](en.md) · [简体中文](zh-cn.md) · [繁體中文](zh-tw.md) · **日本語** · [Español](es.md) · [Deutsch](de.md) · [Português](pt-br.md) · [한국어](ko.md) · [ไทย](th.md) · [Français](fr.md) · [Italiano](it.md) · [हिन्दी](hi.md)
+[← GitHub](../README.md) · [English](en.md) · [简体中文](zh-cn.md) · [繁體中文](zh-tw.md) · **日本語** · [Español](es.md) · [Deutsch](de.md) · [Português](pt-br.md) · [한국어](ko.md) · [ไทย](th.md) · [Français](fr.md) · [Italiano](it.md) · [हिन्दी](hi.md) · [Bahasa Indonesia](id.md) · [Русский](ru.md) · [Bahasa Melayu](ms.md)
 
 **[Visit Alerts でウェブ版を読む](https://alerts.farview.top/ja/ticket-guide?utm_source=github&utm_medium=referral&utm_campaign=nintendo_museum_guide&utm_content=guide_top_ja)** · 2026年12月18日更新
 
@@ -34,9 +34,9 @@
 
 ## チケット購入のポイント
 
-**[抽選に申し込まなくても買えますか？](#drawing)**
+**[抽選に外れたり、申し込みを逃したりしても買えますか？](#drawing)**
 
-はい。公式カレンダーで「On Sale」と表示された月に空きがあれば、先着順で購入できます。
+空きがあれば購入できます。申し込んだ方は、任天堂のチケットサイトでキャンセル待ちの状況をご確認ください。抽選への応募にかかわらず、公式カレンダーで「On Sale」と表示された月の空き枠は先着順で購入できます。
 
 **[完売後に空きが出ることはありますか？](#sold-out)**
 
@@ -58,7 +58,7 @@ Visit Alertsで来館日や期間を指定すると、先着販売の空きが�
 
 ## 1. 購入カレンダーを開く2つの方法
 
-[ミュージアム公式サイト](https://museum.nintendo.com/en/index.html) · [公式チケットサイト](https://museum-tickets.nintendo.com/) · **[公式チケットカレンダーを開く](https://museum-tickets.nintendo.com/en/calendar)**
+[ミュージアム公式サイト](https://museum.nintendo.com/index.html) · [公式チケットサイト](https://museum-tickets.nintendo.com/) · **[公式チケットカレンダーを開く](https://museum-tickets.nintendo.com/en/calendar)**
 
 ミュージアム公式サイトで「Reserve Tickets」を選びます。注意事項を読み、チェックを入れて「Proceed to ticket reservation」を押します。公式チケットサイトから直接「Purchase Tickets」を選んでも、同じカレンダーが開きます。
 
@@ -88,6 +88,8 @@ Visit Alertsで来館日や期間を指定すると、先着販売の空きが�
 
 抽選後に空きが出ると、先着順で販売されることがあります。抽選に外れた方も、申し込まなかった方も購入できます。販売開始時刻は事前に告知されません。空き状況は公式カレンダーで確認しましょう。
 
+[任天堂の公式情報 · 任天堂公式の抽選・キャンセル待ち・入館案内](https://museum.nintendo.com/visit-flow/index.html)
+
 <a href="../assets/sales.webp"><img src="../assets/sales.webp" width="680" alt="抽選と先着販売 · Ticket Availability"></a>
 
 <a name="sold-out"></a>
@@ -100,7 +102,7 @@ Visit Alertsで来館日や期間を指定すると、先着販売の空きが�
 
 ### Visit Alerts
 
-例えば12月19日と20日のどちらでも来館できる場合は、「監視する入館日の範囲」にチェックを入れ、両日を選びます。期間内に1日でも空きが見つかると、すぐにメールが届きます。両日とも空けば日付ごとに通知が届きます。「設定」でTelegramやブラウザの通知も有効にできます。
+連続する2日間のどちらでも来館できる場合は、「監視する入館日の範囲」にチェックを入れ、両日を選びます。期間内に1日でも空きが見つかると、すぐにメールが届きます。両日とも空けば日付ごとに通知が届きます。「設定」でTelegramやブラウザの通知も有効にできます。
 
 **[日程と空き通知を確認する ↗](https://alerts.farview.top/ja/nintendo-museum?utm_source=github&utm_medium=referral&utm_campaign=nintendo_museum_guide&utm_content=sold_out_ja)**
 
@@ -128,6 +130,8 @@ Visit Alertsで来館日や期間を指定すると、先着販売の空きが�
 割引対象の方と同伴者1名は、それぞれ1,100円です。6歳未満は無料です。来館時には、ミュージアム指定の障害者手帳またはミライロIDをご提示ください。通常料金で購入する場合は、割引欄の枚数を0のままにします。
 
 <a href="../assets/access.webp"><img src="../assets/access.webp" width="680" alt="チケット料金 · Prices for those with accessibility needs"></a>
+
+[任天堂の公式情報 · 料金と割引](https://museum.nintendo.com/guide/index.html)
 
 <a name="date-time"></a>
 
@@ -219,6 +223,8 @@ Visit Alertsで来館日や期間を指定すると、先着販売の空きが�
 
 > 通常は呼び出し音が1回鳴って切れます。話す必要はありません。認証が完了すると、自動で「Payment Method」に進みます。
 
+[任天堂の公式情報 · 電話による本人確認](https://support-jp.nintendo.com/app/answers/detail/a_id/38477)
+
 <a name="payment"></a>
 
 ## 9. 任天堂のサイトで支払いを完了する
@@ -259,6 +265,8 @@ Visit Alertsで来館日や期間を指定すると、先着販売の空きが�
 
 > 来館当日、外国籍の方はスタッフにQRチケットとご本人のパスポートをご提示ください。QRコードは公開しないでください。
 
+[任天堂の公式情報 · 任天堂の入館案内](https://museum.nintendo.com/visit-flow/index.html?id=identification)
+
 <a name="faq"></a>
 
 ## 11. よくある質問
@@ -281,10 +289,10 @@ Visit Alertsで来館日や期間を指定すると、先着販売の空きが�
 
 ### 任天堂の公式情報
 
-- [抽選・お支払い・入館の流れ](https://museum.nintendo.com/guide/visit-flow/index.html)
+- [抽選・お支払い・入館の流れ](https://museum.nintendo.com/visit-flow/index.html)
 - [料金と割引](https://museum.nintendo.com/guide/index.html)
 - [電話による本人確認](https://support-jp.nintendo.com/app/answers/detail/a_id/38477)
-- [任天堂の入館案内](https://museum.nintendo.com/en/guide/visit-flow/index.html?id=identification)
+- [任天堂の入館案内](https://museum.nintendo.com/visit-flow/index.html?id=identification)
 
 ---
 

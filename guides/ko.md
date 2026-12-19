@@ -1,6 +1,6 @@
 # 닌텐도 뮤지엄 티켓 구매 가이드
 
-[← GitHub](../README.md) · [English](en.md) · [简体中文](zh-cn.md) · [繁體中文](zh-tw.md) · [日本語](ja.md) · [Español](es.md) · [Deutsch](de.md) · [Português](pt-br.md) · **한국어** · [ไทย](th.md) · [Français](fr.md) · [Italiano](it.md) · [हिन्दी](hi.md)
+[← GitHub](../README.md) · [English](en.md) · [简体中文](zh-cn.md) · [繁體中文](zh-tw.md) · [日本語](ja.md) · [Español](es.md) · [Deutsch](de.md) · [Português](pt-br.md) · **한국어** · [ไทย](th.md) · [Français](fr.md) · [Italiano](it.md) · [हिन्दी](hi.md) · [Bahasa Indonesia](id.md) · [Русский](ru.md) · [Bahasa Melayu](ms.md)
 
 **[Visit Alerts 웹 버전 보기](https://alerts.farview.top/ko/ticket-guide?utm_source=github&utm_medium=referral&utm_campaign=nintendo_museum_guide&utm_content=guide_top_ko)** · 2026년 12월 18일 업데이트
 
@@ -34,9 +34,9 @@
 
 ## 예매 전 자주 묻는 다섯 가지 질문
 
-**[추첨에 응모하지 않아도 티켓을 살 수 있나요?](#drawing)**
+**[추첨에 떨어졌거나 응모하지 못해도 티켓을 살 수 있나요?](#drawing)**
 
-네. 닌텐도 공식 달력에서 On Sale로 표시된 달을 확인하세요. 잔여 티켓은 선착순으로 구매할 수 있습니다.
+네, 잔여 티켓이 있으면 살 수 있습니다. 응모했다면 닌텐도 예매 사이트에 로그인해 대기 명단을 확인하세요. 공식 달력에 On Sale로 표시된 달은 응모 여부와 관계없이 누구나 잔여 티켓을 선착순으로 구매할 수 있습니다.
 
 **[매진된 날짜에 다시 티켓이 나올 수 있나요?](#sold-out)**
 
@@ -88,6 +88,8 @@ Visit Alerts에서 하루 또는 여러 날짜를 선택하세요. 일반 판매
 
 추첨이 끝나면 남은 티켓을 선착순으로 판매하기도 합니다. 당첨되지 않았거나 응모하지 않았더라도 구매할 수 있습니다. 판매 시작 시각은 미리 공지되지 않으니 공식 달력에서 판매 상황을 확인하세요.
 
+[닌텐도 공식 안내 · 닌텐도의 추첨, 추가 당첨 및 입장 규정](https://museum.nintendo.com/en/visit-flow/index.html)
+
 <a href="../assets/sales.webp"><img src="../assets/sales.webp" width="680" alt="추첨과 선착순 판매 · Ticket Availability"></a>
 
 <a name="sold-out"></a>
@@ -100,7 +102,7 @@ Visit Alerts에서 하루 또는 여러 날짜를 선택하세요. 일반 판매
 
 ### Visit Alerts
 
-예를 들어 12월 19일과 20일 모두 방문할 수 있다면 ‘여러 방문일 모니터링’을 체크하고 두 날짜를 선택하세요. 이 중 하루라도 잔여 티켓이 확인되는 즉시 알림을 보냅니다. 두 날짜 모두 티켓이 나오면 날짜별로 따로 알려 드립니다. 이메일을 확인하거나 ‘설정’에서 텔레그램 또는 브라우저 알림을 켜세요.
+연속된 이틀 중 어느 날이든 방문할 수 있다면 ‘여러 방문일 모니터링’을 체크하고 두 날짜를 선택하세요. 이 중 하루라도 잔여 티켓이 확인되는 즉시 알림을 보냅니다. 두 날짜 모두 티켓이 나오면 날짜별로 따로 알려 드립니다. 이메일을 확인하거나 ‘설정’에서 텔레그램 또는 브라우저 알림을 켜세요.
 
 **[날짜 및 알림 확인 ↗](https://alerts.farview.top/ko/nintendo-museum?utm_source=github&utm_medium=referral&utm_campaign=nintendo_museum_guide&utm_content=sold_out_ko)**
 
@@ -128,6 +130,8 @@ Visit Alerts에서 하루 또는 여러 날짜를 선택하세요. 일반 판매
 할인 대상 장애인 본인과 동반 1인은 각각 1,100엔입니다. 6세 미만은 무료입니다. 뮤지엄에서 인정하는 장애인 증명서 또는 미라이로 ID를 지참하세요. 일반 티켓만 구매한다면 이 항목은 0으로 두세요.
 
 <a href="../assets/access.webp"><img src="../assets/access.webp" width="680" alt="티켓 가격과 할인 · Prices for those with accessibility needs"></a>
+
+[닌텐도 공식 안내 · 티켓 가격과 할인](https://museum.nintendo.com/en/guide/index.html)
 
 <a name="date-time"></a>
 
@@ -219,6 +223,8 @@ Outside Japan 아래에 표시된 번호로 전화하세요. 직접 입력할 �
 
 > 보통 신호음이 한 번 울리고 통화가 종료됩니다. 따로 말할 필요는 없습니다. 인증되면 Payment Method 화면이 자동으로 열립니다.
 
+[닌텐도 공식 안내 · 전화 인증](https://support-jp.nintendo.com/app/answers/detail/a_id/38477)
+
 <a name="payment"></a>
 
 ## 9. 닌텐도 공식 사이트에서 결제하기
@@ -259,6 +265,8 @@ Confirm Details를 누르고 방문일, 입장 시간대, 이름과 총액을 �
 
 > 방문 당일 일본 국적이 아닌 방문객은 각자의 티켓 QR 코드와 본인 여권을 제시하세요. QR 코드는 다른 사람에게 공개하지 마세요.
 
+[닌텐도 공식 안내 · 닌텐도 입장 요건](https://museum.nintendo.com/en/visit-flow/index.html?id=identification)
+
 <a name="faq"></a>
 
 ## 11. 자주 묻는 질문
@@ -281,10 +289,10 @@ Confirm Details를 누르고 방문일, 입장 시간대, 이름과 총액을 �
 
 ### 닌텐도 공식 안내
 
-- [추첨, 결제 및 입장 절차](https://museum.nintendo.com/en/guide/visit-flow/index.html)
+- [추첨, 결제 및 입장 절차](https://museum.nintendo.com/en/visit-flow/index.html)
 - [티켓 가격과 할인](https://museum.nintendo.com/en/guide/index.html)
 - [전화 인증](https://support-jp.nintendo.com/app/answers/detail/a_id/38477)
-- [닌텐도 입장 요건](https://museum.nintendo.com/en/guide/visit-flow/index.html?id=identification)
+- [닌텐도 입장 요건](https://museum.nintendo.com/en/visit-flow/index.html?id=identification)
 
 ---
 
